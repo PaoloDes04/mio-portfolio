@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paolodes04.github.io/mio-portfolio/
