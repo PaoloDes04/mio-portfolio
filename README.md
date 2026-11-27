@@ -59,7 +59,7 @@ npm run deploy
 
 I am currently pursuing a degree in Computer Engineering and Cyber Security and actively seeking opportunities to apply my skills in real-world scenarios.
 
-- **Email:** [paolodp004@gmail.com](mailto:paolo19072004@gmail.com)
+- **Email:** [paolodp004@gmail.com](mailto:paolodp004@gmail.com)
 - **LinkedIn:** [Paolo Desiderio](https://www.linkedin.com/in/paolo-desiderio-9979b9394/)
 - **GitHub:** [@PaoloDes04](https://github.com/PaoloDes04)
 
