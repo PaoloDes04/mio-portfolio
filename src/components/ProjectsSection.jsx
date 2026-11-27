@@ -100,7 +100,7 @@ export default function ProjectsSection() {
       </div>
 
       <div className="grid md:grid-cols-2 gap-6">
-        {filteredProjects.map((project) => {
+        {filteredProjects.map((project, index) => {
           const style = ACCENT_STYLES[project.accent] || ACCENT_STYLES.cyan;
           const HeaderIcon = style.icon;
           const isFeaturedWide = index === 0 && filteredProjects.length % 2 === 1;
