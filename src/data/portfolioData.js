@@ -10,13 +10,7 @@ export const PROFILE = {
   cvFilename: 'Paolo_Desiderio_Cybersecurity_CV.pdf',
   headline: 'Engineering Secure Systems & Privacy-Preserving AI.',
   summary:
-    'Computer Engineering & Cybersecurity candidate at University of Naples Parthenope with experimental research in Federated Learning, Fully Homomorphic Encryption (CKKS), applied ML threat detection, and award-winning mobile & full-stack development.',
-  highlights: [
-    { label: 'CKKS Fidelity', value: '10⁻⁸ ε_max', detail: 'Zero accuracy loss in FHE' },
-    { label: 'ML Threat Accuracy', value: '96%+', detail: '48-feature URL classifier' },
-    { label: 'Award Winner', value: '1st Place', detail: 'Best App Award 2026' },
-    { label: 'English Level', value: 'CEFR C2', detail: 'British Council Certified' },
-  ],
+    'Computer Engineering & Cybersecurity graduate from University of Naples Parthenope (93/110) with experimental research in Federated Learning, Fully Homomorphic Encryption (CKKS), applied ML threat detection, and award-winning mobile & full-stack development.',
 };
 
 export const RESEARCH_SPOTLIGHT = {
@@ -167,7 +161,7 @@ export const PROJECTS = [
 export const EDUCATION = [
   {
     period: '2023 – 2026',
-    status: 'Pending Defense · 2026',
+    status: 'Graduated · 93/110',
     degree: 'B.Sc. in Computer Engineering & Computer Science for Cybersecurity (L-8)',
     institution: 'Università degli Studi di Napoli "Parthenope"',
     location: 'Naples, Italy',

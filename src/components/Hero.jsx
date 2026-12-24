@@ -14,7 +14,7 @@ export default function Hero() {
           <Reveal delay={50}>
             <div className="inline-flex flex-wrap items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-300 text-xs font-mono">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>B.Sc. Cybersecurity Candidate · Open to Opportunities</span>
+              <span>B.Sc. Cybersecurity Graduate · Open to Opportunities</span>
             </div>
           </Reveal>
 
@@ -121,26 +121,6 @@ export default function Hero() {
           </Reveal>
         </div>
       </div>
-
-      {/* Highlights Bento Strip */}
-      <Reveal delay={300}>
-        <div className="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4">
-          {PROFILE.highlights.map((item) => (
-            <div
-              key={item.label}
-              className="rounded-xl bg-white/[0.03] border border-white/[0.08] p-4 sm:p-5 hover:border-cyan-500/30 transition-colors"
-            >
-              <p className="font-mono text-xs uppercase tracking-wider text-slate-400">
-                {item.label}
-              </p>
-              <p className="font-display text-2xl sm:text-3xl font-bold text-white mt-1.5">
-                {item.value}
-              </p>
-              <p className="text-xs text-slate-400 mt-1">{item.detail}</p>
-            </div>
-          ))}
-        </div>
-      </Reveal>
     </section>
   );
 }
