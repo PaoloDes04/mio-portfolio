@@ -32,9 +32,6 @@ export default function ContactSection() {
               <h2 className="font-display text-3xl sm:text-5xl font-bold text-white tracking-tight">
                 Let&apos;s Connect
               </h2>
-              <p className="mt-4 text-slate-300/90 text-base sm:text-lg leading-relaxed">
-                Open to cybersecurity research collaborations, privacy-preserving ML initiatives, and software engineering opportunities worldwide.
-              </p>
 
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
                 <a
